@@ -71,7 +71,7 @@
         "beta": false,
         "forceUpdate": true,
         "openTesting": false,
-        "debugConfig": "https://raw.githubusercontent.com/comsoftguide/pgofeed/refs/heads/main/mapserver_new.json",
-        "productionConfig": "https://raw.githubusercontent.com/comsoftguide/pgofeed/refs/heads/main/mapserver1.json"
+        "debugConfig": "mapserver_new.json",
+        "productionConfig": "mapserver1.json"
     }
 }
